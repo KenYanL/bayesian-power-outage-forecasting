@@ -1,0 +1,44 @@
+{
+  "model": "M8",
+  "stage": "development",
+  "scope": "New_Castle",
+  "rows": 52584,
+  "prior_scale": 1.0,
+  "status": "completed",
+  "predictors": [
+    "temperature_2m",
+    "relative_humidity_2m",
+    "dew_point_2m",
+    "precipitation",
+    "surface_pressure",
+    "cloud_cover",
+    "wind_speed_10m",
+    "wind_gusts_10m",
+    "soil_temperature_0_to_7cm",
+    "soil_moisture_0_to_7cm",
+    "outage_lag_log"
+  ],
+  "n_predictors": 11,
+  "observation_indicator_included": false,
+  "zero_filled_targets_included": true,
+  "input_hashes": {
+    "data/train_2015_2020.csv": "cc4ab7aa5cc22c2c95a87cff91d600ac15f6f1b907f2fed58136c069549079af",
+    "models/preprocessing.joblib": "1dd399f813d996eda0e5029e30c496cc4d000422f0b5262ce5c9299dbb48b6a8",
+    "data/model_matrices/X_train.csv": "0483663db135a3ddf16944cc48009f5c951d30213cb38529dded3bc1c3f5be1d"
+  },
+  "seconds": 2512.117,
+  "max_rhat": 1.00339490107519,
+  "min_ess_bulk": 1687.83559233537,
+  "min_ess_tail": 2076.90760220602,
+  "divergences": 0,
+  "treedepth_warnings": 0,
+  "csv_files": [
+    "models/posteriors/New_Castle/chain_1.csv",
+    "models/posteriors/New_Castle/chain_2.csv",
+    "models/posteriors/New_Castle/chain_3.csv",
+    "models/posteriors/New_Castle/chain_4.csv"
+  ],
+  "diagnostics_method": "R posterior: rank-normalized split Rhat, bulk ESS and tail ESS",
+  "diagnostics_pass": true,
+  "timing_definition": "sum of elapsed sampling job times across four chains; excludes interruption downtime"
+}

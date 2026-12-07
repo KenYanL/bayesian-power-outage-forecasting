@@ -1,0 +1,32 @@
+{
+  "source_archive_sha256": "f0dd2db3bc2c9bf1205ffb04fe994bfe6bd672606ec2be4ae705754baf62ff55",
+  "training_years": "2015-2020",
+  "testing_years": "2021-2022 combined",
+  "include_zero_filled_targets": true,
+  "n_train": 105168,
+  "n_test": 35040,
+  "mae_point_forecast": "NB2 posterior predictive mixture median",
+  "retain_mean_mae": true,
+  "seed": 5870,
+  "chains": 4,
+  "warmup_per_chain": 1000,
+  "posterior_draws_per_chain": 1000,
+  "adapt_delta": 0.95,
+  "max_treedepth": 12,
+  "retain_source_rows": true,
+  "predictors": [
+    "temperature_2m",
+    "relative_humidity_2m",
+    "dew_point_2m",
+    "precipitation",
+    "surface_pressure",
+    "cloud_cover",
+    "wind_speed_10m",
+    "wind_gusts_10m",
+    "soil_temperature_0_to_7cm",
+    "soil_moisture_0_to_7cm",
+    "outage_lag_log"
+  ],
+  "n_predictors": 11,
+  "observation_indicator_included": false
+}

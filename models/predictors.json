@@ -1,0 +1,43 @@
+{
+  "version": "zero_included_11_predictors",
+  "predictors": [
+    "temperature_2m",
+    "relative_humidity_2m",
+    "dew_point_2m",
+    "precipitation",
+    "surface_pressure",
+    "cloud_cover",
+    "wind_speed_10m",
+    "wind_gusts_10m",
+    "soil_temperature_0_to_7cm",
+    "soil_moisture_0_to_7cm",
+    "outage_lag_log"
+  ],
+  "groups": {
+    "weather": [
+      "temperature_2m",
+      "relative_humidity_2m",
+      "dew_point_2m",
+      "precipitation",
+      "surface_pressure",
+      "cloud_cover",
+      "wind_speed_10m",
+      "wind_gusts_10m",
+      "soil_temperature_0_to_7cm",
+      "soil_moisture_0_to_7cm"
+    ],
+    "lagged_outage": [
+      "outage_lag_log"
+    ]
+  },
+  "lag_transform": "log1p applied before standardization",
+  "indicator_time": "Observation flags are audit metadata only; no observation or missingness indicator enters X or selects fitting/evaluation rows.",
+  "census": "removed from the primary matrix (constant within county-year; rank deficient with two counties)",
+  "persistence_column": "outage_lag_raw (not a predictor)",
+  "preprocessing_fit_rows": "All 2015-2020 target rows, including zero-filled targets",
+  "split": {
+    "train": "2015-2020",
+    "validation": "2021",
+    "test": "2022"
+  }
+}

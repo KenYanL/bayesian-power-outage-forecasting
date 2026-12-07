@@ -1,0 +1,4 @@
+fit,source_model,training_rows,chains,posterior_draws,sampling_seconds,max_rhat,min_ess_bulk,min_ess_tail,divergences,treedepth_warnings,diagnostics_pass
+Global,M6,105168,4,4000,4051.53,1.00342528169749,1653.63172850446,2080.11478375697,0,0,True
+DC,M8,52584,4,4000,2114.632,1.00302902448792,1717.34820557079,2169.40387392106,0,0,True
+New_Castle,M8,52584,4,4000,2512.117,1.00339490107519,1687.83559233537,2076.90760220602,0,0,True
